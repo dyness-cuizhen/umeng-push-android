@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.umeng.umsdk</groupId>
+  <artifactId>push</artifactId>
+  <version>7.0.3</version>
+  <packaging>aar</packaging>
+  <name>umeng-push</name>
+  <description>Official Umeng U-Push Android 7.0.3 binary.</description>
+  <url>https://developer.umeng.com/docs/67966/detail/98589</url>
+  <developers>
+    <developer>
+      <id>umeng</id>
+      <name>umsdk</name>
+      <email>umeng_sdk@cloud.umeng.com</email>
+    </developer>
+  </developers>
+  <dependencies/>
+</project>
