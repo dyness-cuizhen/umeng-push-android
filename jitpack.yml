@@ -1,3 +1,6 @@
 install:
   - mvn install:install-file -Dfile=umeng-push-7.0.3.aar -DgroupId=com.umeng.umsdk -DartifactId=push -Dversion=7.0.3 -Dpackaging=aar -DpomFile=umeng-push-7.0.3.pom
   - mvn install:install-file -Dfile=umeng-utunnel-1.0.6.aar -DgroupId=com.umeng.umsdk -DartifactId=umeng-utunnel -Dversion=1.0.6 -Dpackaging=aar -DpomFile=umeng-utunnel-1.0.6.pom
+  - mvn install:install-file -Dfile=umeng-alicloud-httpdns-1.3.2.3.1.jar -DgroupId=com.umeng.umsdk -DartifactId=alicloud-httpdns -Dversion=1.3.2.3.1 -Dpackaging=jar -DpomFile=umeng-alicloud-httpdns-1.3.2.3.1.pom
+  - mvn install:install-file -Dfile=umeng-alicloud-utils-2.0.0.1.jar -DgroupId=com.umeng.umsdk -DartifactId=alicloud-utils -Dversion=2.0.0.1 -Dpackaging=jar -DpomFile=umeng-alicloud-utils-2.0.0.1.pom
+  - mvn install:install-file -Dfile=umeng-alicloud_beacon-1.0.5.jar -DgroupId=com.umeng.umsdk -DartifactId=alicloud_beacon -Dversion=1.0.5 -Dpackaging=jar -DpomFile=umeng-alicloud_beacon-1.0.5.pom

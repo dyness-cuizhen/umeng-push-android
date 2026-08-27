@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.umeng.umsdk</groupId>
+  <artifactId>alicloud-utils</artifactId>
+  <version>2.0.0.1</version>
+  <packaging>jar</packaging>
+  <name>umeng-alicloud-utils</name>
+  <description>Official Umeng AliCloud Utils Android 2.0.0.1 binary.</description>
+  <url>https://developer.umeng.com/docs/67966/detail/98589</url>
+  <developers>
+    <developer>
+      <id>umeng</id>
+      <name>umsdk</name>
+      <email>umeng_sdk@cloud.umeng.com</email>
+    </developer>
+  </developers>
+  <dependencies/>
+</project>
